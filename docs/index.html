@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Diffugue fills gaps in symbolic scores with discrete diffusion. Watch and listen as the missing parts take shape.">
+  <title>Diffugue — Symbolic Music with Discrete Diffusion</title>
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <main>
+    <header>
+      <h1>DIFFUGUE</h1>
+      <div class="intro">
+        <p class="subtitle">Discrete Diffusion Language Modeling for Symbolic Music Representation and Generation</p>
+      </div>
+    </header>
+    <nav aria-label="Project resources">
+      <a href="https://arxiv.org/abs/2612.06339">📄 Paper</a>
+      <a href="https://github.com/naivecynics/Diffugue">💻 Code</a>
+      <a href="https://huggingface.co/naivecynics/Diffugue">🤗 Models</a>
+    </nav>
+    <figure>
+      <div class="screen">
+        <a class="poster" href="https://youtu.be/78gHYK0CnvA" aria-label="Play the Diffugue demo">
+          <img src="./spiral.webp" width="1440" height="810" alt="">
+          <span class="play"><span aria-hidden="true">▶</span> Play film</span>
+        </a>
+      </div>
+      <figcaption>
+        <a href="https://youtu.be/78gHYK0CnvA">Watch on YouTube</a>
+      </figcaption>
+    </figure>
+  </main>
+  <script>
+    document.querySelector('.poster').addEventListener('click', function (event) {
+      if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
+      event.preventDefault();
+      const player = document.createElement('iframe');
+      player.title = 'Diffugue demo film';
+      player.src = 'https://www.youtube-nocookie.com/embed/78gHYK0CnvA?autoplay=1';
+      player.allow = 'autoplay; encrypted-media; picture-in-picture; fullscreen';
+      player.allowFullscreen = true;
+      player.referrerPolicy = 'strict-origin-when-cross-origin';
+      this.replaceWith(player);
+      player.focus();
+    });
+  </script>
+</body>
+</html>
