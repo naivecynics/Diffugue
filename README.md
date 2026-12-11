@@ -42,7 +42,7 @@ For score representations, `encode` returns the mean of the last-layer token rep
 
 ### Training
 
-Training averages the masked loss (weighted by inverse mask probability) over all non-padding tokens in an optimizer update, across devices and gradient accumulation steps.
+Training computes the loss only on masked tokens and weights it by the inverse masking probability.
 
 ```bash
 uv run diffugue train --recipe tiny --device cpu --data examples --steps 20 --output runs/tiny
