@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "diffugue"
+version = "0.1.0rc1"
+description = "Discrete diffusion on symbolic scores"
+requires-python = ">=3.10"
+dependencies = ["torch>=2.6,<3", "transformers==5.0.0", "tokenizers==0.22.2", "safetensors>=0.4.3", "numpy>=1.26", "huggingface-hub>=1,<2"]
+
+[project.scripts]
+diffugue = "diffugue.cli:main"
+
+[tool.setuptools.package-data]
+diffugue = ["resources/*.json", "vendor/*.py", "vendor/COPYING.LESSER", "vendor/NOTICE.md"]

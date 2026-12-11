@@ -1,0 +1,5 @@
+{
+  "tiny": {"microbatch":1,"accum":1,"epochs":4,"peak_lr":0.0003,"warmup_steps":0,"bpe_dropout":0,"augment_probability":0},
+  "base": {"microbatch":4,"accum":40,"epochs":8,"peak_lr":0.0003,"warmup_steps":1000,"bpe_dropout":0,"augment_probability":0},
+  "cpt": {"microbatch":4,"accum":4,"epochs":1,"peak_lr":0.00003,"warmup_steps":200,"bpe_dropout":0.05,"augment_probability":0.2}
+}
