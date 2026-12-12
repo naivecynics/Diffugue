@@ -26,8 +26,6 @@ uv run diffugue infill --input examples/chameleon.musicxml --voice 1,2,3 --bars 
 
 Pass an ABC, MusicXML or MXL file with `--input`. The inference pipeline is simple and flexible: adapt the [masking](src/diffugue/canvas.py) or [decoding](src/diffugue/generation.py) to your own workflow.
 
-MusicXML and MXL imports use a bundled [xml2abc](src/diffugue/vendor/NOTICE.md) for ABC grouping and slurs. Cells outside the editable ABC subset retain their explicit XML-derived note lengths. XML output patches the original score rather than re-engraving untouched parts.
-
 | Task | Selection |
 | --- | --- |
 | Continue the score | `expand --bars 4` appends four bars across all voices. Add `--after B` to write a new ending after bar B. |
